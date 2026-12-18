@@ -76,6 +76,6 @@ Commercial client platforms and enterprise systems used by real customers, staff
 * **Key Contributions:**
   * Refined the website's UI/UX hierarchy and frontend components for smoother product discovery.
   * Implemented new production features and resolved functional bugs across both frontend and backend layers.
-* **The Human & UX Touch:** Informed directly by live conversations with customers at pop-up booths and 10% social engagement growth insights—removing confusion points shoppers raised in person.
+* **The Human & UX Touch:** Informed directly by live conversations with customers at pop-up booths and campaign insights (`13.3K+` organic views, `+63.3%` engagement lift, `₱65,650` DPC4 event sales)—removing confusion points shoppers raised in person.
 * **Bundled Assets (`assets/projects/real-projects/off-grid-lifestyle-ph/`):**
   * *Pending capture* — see [`assets/projects/real-projects/off-grid-lifestyle-ph/README.md`](../assets/projects/real-projects/off-grid-lifestyle-ph/README.md) for screenshot checklist.

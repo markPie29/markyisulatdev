@@ -30,9 +30,8 @@
 * **Website:** [oglifestyleph.com](https://oglifestyleph.com)
 * **Overview:** Leads social media, campaign planning, on-ground pop-up marketing, and retail graphic design while collaborating on full-stack improvements to `oglifestyleph.com`.
 * **Marketing & Design Results:**
-  * Managed social media channels and campaign planning, lifting engagement and online presence **10% above baseline**.
-  * Executed event documentation and live pop-up booth selling, generating **12% higher sales** than the brand's usual pop-up average.
-  * Designed **5+ retail shirts** for the brand's clothing line that converted directly into sales.
+  * Illustrated **8 original retail shirt designs** (*Social Club*, *DPC4*, *SOTG*) and ran organic launch campaigns generating **13.3K+ organic views (+66.1%, ₱0 ad spend)** and **+63.3% engagement lift** (`98` interactions, `757` page visits), with all three October drops ranking **#2–#4 all-time** on the brand's page.
+  * Helped drive **₱65,650 in single-event tournament sales (+10.2% YoY vs. 2025)** at Dogpound Ultimate Cup 4 through hero event-exclusive designs, pre-drop priming, and live on-ground pop-up selling (plus **11+ Social Club tees** confirmed sold onsite).
 * **Web Development Contributions (*Collaborative Build* with a partner developer):**
   * Improved UI/UX, design consistency, and frontend layouts across `oglifestyleph.com`.
   * Implemented new features and resolved functional bugs across frontend and backend code.

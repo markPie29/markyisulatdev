@@ -54,9 +54,8 @@ export const EXPERIENCE_ROLES: ExperienceRole[] = [
     overview:
       "Drives social media strategy, retail apparel design, and on-ground pop-up booth conversions for an outdoor lifestyle brand, alongside collaborative full-stack UI/UX and feature contributions on oglifestyleph.com.",
     achievements: [
-      "Managed end-to-end social channels and targeted campaign planning, growing overall brand engagement 10% above initial baseline.",
-      "Executed on-ground event documentation and live pop-up booth selling, generating 12% higher sales than the brand's usual pop-up booth average.",
-      "Designed 5+ retail shirt pieces for the apparel line that directly converted into customer purchases.",
+      "Illustrated 8 original retail shirt designs (Social Club, DPC4, SOTG) and ran organic launch campaigns generating 13.3K+ organic views (+66.1%, ₱0 ad spend) and +63.3% engagement lift (98 interactions, 757 page visits), with all three October drops ranking #2–#4 all-time on the brand's page.",
+      "Helped drive ₱65,650 in single-event tournament sales (+10.2% YoY vs. 2025) at Dogpound Ultimate Cup 4 through hero event-exclusive designs, pre-drop priming, and live on-ground pop-up selling (plus 11+ Social Club tees confirmed sold onsite).",
       "Collaborated with a partner developer on oglifestyleph.com to refine UI/UX hierarchy, responsiveness, new storefront features, and frontend/backend bug fixes.",
     ],
     humanImpact:

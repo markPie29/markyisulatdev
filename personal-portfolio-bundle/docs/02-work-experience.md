@@ -14,9 +14,8 @@ Each entry follows a **5-part structure**:
 * **Website:** [oglifestyleph.com](https://oglifestyleph.com)
 * **Overview:** Drives digital and physical marketing initiatives and retail apparel design for Off Grid Lifestyle PH, alongside collaborative full-stack web development contributions on their live e-commerce/brand platform.
 * **Marketing & Graphic Design Scope & Results:**
-  * Managed end-to-end social media channels and planned targeted marketing campaigns, growing overall engagement and social presence **10% above** the initial baseline.
-  * Executed on-ground marketing including event documentation and live pop-up booth selling, generating **12% higher sales** than the brand's usual pop-up booth average using conversational and marketing skills.
-  * Designed **5+ retail shirts** for the brand's clothing line that directly converted into customer sales.
+  * Illustrated **8 original retail shirt designs** (*Social Club*, *DPC4*, *SOTG*) and ran organic launch campaigns generating **13.3K+ organic views (+66.1%, ₱0 ad spend)** and **+63.3% engagement lift** (`98` interactions, `757` page visits), with all three October drops ranking **#2–#4 all-time** on the brand's page.
+  * Helped drive **₱65,650 in single-event tournament sales (+10.2% YoY vs. 2025)** at Dogpound Ultimate Cup 4 through hero event-exclusive designs, pre-drop priming, and live on-ground pop-up selling (plus **11+ Social Club tees** confirmed sold onsite).
 * **Web Development Contributions (*Collaborative Build* with a partner developer):**
   * Improved overall visual design, UI/UX, and frontend responsiveness of `oglifestyleph.com`.
   * Implemented new customer-facing features and fixed functional bugs across frontend and backend logic.

@@ -269,7 +269,7 @@ export const STACK_CATEGORIES: StackCategory[] = [
       },
       {
         name: "Klaviyo & Meta Business Suite",
-        proof: "Conversion-focused email campaigns & +10% social growth execution",
+        proof: "Conversion-focused email campaigns & +66.1% organic views / +63.3% engagement growth",
         projectSlug: "off-grid-lifestyle-ph",
       },
     ],

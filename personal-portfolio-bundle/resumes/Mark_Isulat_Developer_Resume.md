@@ -24,9 +24,8 @@ Antipolo City, Philippines | 0948-679-3481 | markyisulat@gmail.com | [markyisula
 ### Digital Marketing Specialist & Graphic Designer (Project-Based) • Off Grid Lifestyle PH (Aug 2026 – Present)
 *Next.js, Supabase, Tailwind CSS, Adobe Photoshop, Illustrator, Canva, CapCut, Meta Business Suite*  
 *Primarily remote, with on-site meetings, pop-up booths, and events | oglifestyleph.com*
-- Managed social media channels, campaign planning, event documentation, and on-site selling at pop-up booths.
-- Grew overall social engagement and brand presence **10% above baseline** and generated **12% higher sales** than the brand's usual pop-up booth average when selling on-site.
-- Designed **5+ retail shirts** for the clothing line that directly converted into sales.
+- Illustrated **8 original retail shirt designs** (*Social Club*, *DPC4*, *SOTG*) and ran organic launch campaigns generating **13.3K+ organic views (+66.1%, ₱0 ad spend)** and **+63.3% engagement lift** (`98` interactions, `757` page visits), with all three October drops ranking **#2–#4 all-time** on the brand's page.
+- Helped drive **₱65,650 in single-event tournament sales (+10.2% YoY vs. 2025)** at Dogpound Ultimate Cup 4 through hero event-exclusive designs, pre-drop priming, and live on-ground pop-up selling (plus **11+ Social Club tees** confirmed sold onsite).
 - **Collaborative Web Development:** Partnered with a co-developer to improve `oglifestyleph.com` UI/UX and frontend architecture, implement new features, and fix bugs across frontend and backend logic.
 
 ### Full Stack Web Developer (Intern) • Nexvision Innovations Inc. (2026)

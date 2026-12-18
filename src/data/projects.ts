@@ -246,7 +246,7 @@ export const PROJECTS: ProjectItem[] = [
     shortDescription:
       "Collaborative Next.js e-commerce storefront paired with outdoor apparel retail campaigns.",
     summary:
-      "Ongoing collaborative Next.js and Supabase e-commerce improvements paired with social campaigns (+10% engagement) and pop-up retail strategy (+12% booth sales).",
+      "Ongoing collaborative Next.js and Supabase e-commerce improvements paired with organic launch campaigns (13.3K+ views, +66.1% at ₱0 ad spend; +63.3% engagement lift) and DPC4 pop-up sales (₱65,650, +10.2% YoY).",
     problemContext:
       "As an active outdoor lifestyle apparel brand running both digital ad campaigns and physical weekend pop-up booths, Off Grid Lifestyle PH needed rapid storefront UI/UX refinements, new shopping features, and bug fixes to turn online discovery into completed checkouts.",
     architectureHighlights: [
@@ -258,9 +258,9 @@ export const PROJECTS: ProjectItem[] = [
       "Working the brand's pop-up booths and listening directly to shoppers reveal their sizing questions and browsing habits shaped every layout fix on oglifestyleph.com—anchoring engineering decisions in live buyer feedback.",
     techStack: ["Next.js", "Supabase", "Tailwind CSS", "Adobe Photoshop"],
     metrics: [
-      "+10% social presence & engagement lift",
-      "+12% higher pop-up booth conversion",
-      "5+ retail shirt designs converted into sales",
+      "₱65,650 single-event DPC4 sales (+10.2% YoY vs. 2025)",
+      "13.3K+ organic views (+66.1%, ₱0 ad spend) & +63.3% engagement lift",
+      "8 original retail shirt designs; Oct drops ranked #2–#4 all-time on page",
       "Live collaborative commits on oglifestyleph.com",
     ],
     coverImage:

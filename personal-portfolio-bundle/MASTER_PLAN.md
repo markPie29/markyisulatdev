@@ -76,7 +76,7 @@ graph LR
 ## 5. Comprehensive Work Experience (5 Industry Roles)
 
 Unified reverse-chronological timeline framed through **The Engineer's Lens**:
-1. **Digital Marketing Specialist & Graphic Designer (Project-Based)** • Off Grid Lifestyle PH (*Aug 2026 – Present*) — Social engagement +10%, pop-up booth sales +12%, 5+ retail shirts converted into sales, plus collaborative Next.js/Supabase website improvements.
+1. **Digital Marketing Specialist & Graphic Designer (Project-Based)** • Off Grid Lifestyle PH (*Aug 2026 – Present*) — `8` original retail shirt designs, `13.3K+` organic views (`+66.1%`, `₱0` ad spend), `+63.3%` engagement lift (`#2–#4` all-time page posts), `₱65,650` DPC4 event sales (`+10.2% YoY`), plus collaborative Next.js/Supabase website improvements.
 2. **Full Stack Web Developer (Intern)** • Nexvision Innovations Inc. (*2026, Marikina City*) — SK Logistics 100+ user ERP across Accounting, Admin, Dispatch, Owners, Executive modules; 10+ features, 50+ bug fixes; voluntary unofficial guide for incoming interns (lead devs handled deployment/turnover).
 3. **Freelance Full-Stack Developer, Designer & Marketer** • Marked Media (*2024 – Present*) — Doze Beauty Lounge (`dozebeautylounge.com`), Kado Kohi collaborative full-stack site (`kadokohi.com`), branding/pubmats/apparel, and marketing campaigns.
 4. **Project-Based Digital Marketing & Content Specialist** • Marketing Hive (*2024 – 2026, International Clients*) — Ad graphics, Klaviyo email campaigns, short-form videos, and conversion funnel optimization.

@@ -7,4 +7,4 @@ No screenshots for `oglifestyleph.com` existed in `react-portfolio-2k26` at expo
 * [ ] `cover.png` — Homepage hero / storefront overview (desktop)
 * [ ] `01.png` — Features / product catalog or UI improvements you contributed
 * [ ] `02.png` — Mobile responsive view or checkout / key interactive section
-* [ ] *(Optional)* `retail-shirts/` — Photos or mockups of the 5+ retail shirt designs if referenced in your experience breakdown
+* [ ] *(Optional)* `retail-shirts/` — Photos or mockups of the 8 original retail shirt designs if referenced in your experience breakdown
