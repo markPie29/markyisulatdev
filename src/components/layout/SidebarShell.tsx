@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
-import { PROFILE } from "@/data/profile";
+import { CREATIVE_PORTFOLIO, PROFILE } from "@/data/profile";
 import { LineSidebar } from "@/components/layout/LineSidebar";
 import {
   getActiveNavIndex,
@@ -45,6 +45,27 @@ export function SidebarShell() {
             {PROFILE.shortRole}
           </span>
         </Link>
+
+        <div
+          aria-label="Portfolio switcher"
+          className="mt-3.5 grid grid-cols-2 gap-px border border-line bg-line"
+        >
+          <span
+            aria-current="page"
+            className="flex items-center justify-center bg-invert-bg px-2 py-1.5 font-mono text-[10px] font-medium uppercase tracking-wider text-invert-fg"
+          >
+            Dev
+          </span>
+          <a
+            href={CREATIVE_PORTFOLIO.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-1 bg-bg px-2 py-1.5 font-mono text-[10px] uppercase tracking-wider text-fg-muted transition-colors hover:bg-surface hover:text-fg focus-visible:outline focus-visible:outline-1 focus-visible:outline-fg"
+          >
+            <span>Creative</span>
+            <ArrowUpRight size={11} aria-hidden="true" />
+          </a>
+        </div>
       </div>
 
       {/* Middle: Cursor-Proximity LineSidebar Navigation */}

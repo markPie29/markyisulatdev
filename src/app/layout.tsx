@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { JetBrains_Mono } from "next/font/google";
+import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { ResumeModalProvider } from "@/components/layout/ResumeModal";
 import { LoadingScreen } from "@/components/layout/LoadingScreen";
@@ -69,6 +69,13 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-jakarta",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://markyisulat.dev"),
   title: {
@@ -115,7 +122,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${helveticaNeue.variable} ${jetbrainsMono.variable}`}
+      className={`${helveticaNeue.variable} ${jetbrainsMono.variable} ${plusJakartaSans.variable}`}
       suppressHydrationWarning
     >
       <body className="min-h-screen bg-bg text-fg font-sans antialiased">

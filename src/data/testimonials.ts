@@ -1,4 +1,5 @@
 import type { TestimonialItem } from "@/types/portfolio";
+import { CREATIVE_PORTFOLIO } from "@/data/profile";
 
 export const TESTIMONIALS: TestimonialItem[] = [
   {
@@ -25,7 +26,8 @@ export const TESTIMONIALS: TestimonialItem[] = [
     serviceTag: "APPAREL & GRAPHIC DESIGN",
     quote:
       "Good Day sir! I'd like to say thank you for the opportunity to work with you. You were able to bring my ideas and even my rough sketches to life exactly how I envisioned them. Super bilis kausap, easy to work with, and very professional throughout the process. Highly recommended!",
-    projectSlug: "higher-than-limits",
+    externalUrl: CREATIVE_PORTFOLIO.workUrl,
+    externalLabel: "View on Creative Portfolio",
     projectTitle: "Higher than Limits",
     deliveredScope: "Custom Cultural Streetwear & Apparel Graphic Illustrations",
     previewImage: "/assets/projects/multimedia-design/higher-than-limits/cover.png",
@@ -40,7 +42,8 @@ export const TESTIMONIALS: TestimonialItem[] = [
     serviceTag: "BRAND IDENTITY & REBRANDING",
     quote:
       "Thanks ... The logo collaboration we did for Leah Borbon's Hope For Angels Shelter was way too fast finished. It's a wrap!",
-    projectSlug: "hope-for-angels",
+    externalUrl: CREATIVE_PORTFOLIO.workUrl,
+    externalLabel: "View on Creative Portfolio",
     projectTitle: "Hope for Angels by Leah Borbon",
     deliveredScope: "Complete Shelter Rebrand, Identity System & Fundraising Shirt Concepts",
     previewImage: "/assets/projects/multimedia-design/hope-for-angels/cover.png",

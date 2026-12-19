@@ -2,6 +2,7 @@ import type {
   ConsultationTier,
   ServiceOffering,
 } from "@/types/portfolio";
+import { CREATIVE_PORTFOLIO } from "@/data/profile";
 
 /**
  * External Buy Me a Coffee link for Thesis & Capstone 3-hour review support.
@@ -30,7 +31,7 @@ export const CORE_SERVICES: ServiceOffering[] = [
       "Automated booking, CMS & ERP systems",
     ],
     description:
-      "End-to-end engineering from relational Supabase/PostgreSQL schemas and multi-role security policies to responsive, code-first interfaces built directly in React 19, Next.js, TypeScript, and Electron.",
+      "Full-stack web, desktop, and AI-integrated systems built with React 19, Next.js, TypeScript, Electron, and Supabase.",
     deliverables: [
       "Custom Web & Desktop Applications",
       "Local & Cloud AI Pipeline Integration",
@@ -67,9 +68,9 @@ export const CORE_SERVICES: ServiceOffering[] = [
       "Short-Form Video Editing & Motion Graphics",
     ],
     proofs: [
-      { label: "Hope for Angels", projectSlug: "hope-for-angels" },
-      { label: "PureHubs Nutrition", projectSlug: "purehubs-nutrition" },
-      { label: "ACCESS", projectSlug: "access-brand-identity" },
+      { label: "Hope for Angels", externalUrl: CREATIVE_PORTFOLIO.workUrl },
+      { label: "PureHubs Nutrition", externalUrl: CREATIVE_PORTFOLIO.workUrl },
+      { label: "LVME Cafe", externalUrl: CREATIVE_PORTFOLIO.workUrl },
     ],
   },
   {
@@ -97,8 +98,8 @@ export const CORE_SERVICES: ServiceOffering[] = [
     ],
     proofs: [
       { label: "Off Grid Lifestyle PH", projectSlug: "off-grid-lifestyle-ph" },
-      { label: "Bola Pickleball PH", projectSlug: "bola-pickleball-ph" },
-      { label: "Franchising PH", projectSlug: "franchising-ph" },
+      { label: "Bola Pickleball PH", externalUrl: CREATIVE_PORTFOLIO.workUrl },
+      { label: "Franchising PH", externalUrl: CREATIVE_PORTFOLIO.workUrl },
     ],
   },
 ];
@@ -113,7 +114,7 @@ export const CONSULTATION_TIERS: ConsultationTier[] = [
     durationLabel: "30 MIN DISCOVERY CALL",
     shortDurationLabel: "30 MIN CALL",
     description:
-      "Evaluate whether one of my software engineering, multimedia design, or digital marketing services fits your business goals, workflow bottlenecks, and delivery timeline.",
+      "30-minute discovery call to audit workflow bottlenecks and scope practical build options.",
     highlights: [
       "Audit current manual bottlenecks or conversion friction",
       "Scope practical build vs. buy options and timeline estimates",
@@ -134,7 +135,7 @@ export const CONSULTATION_TIERS: ConsultationTier[] = [
     durationLabel: "KEYNOTE / PANEL / WORKSHOP",
     shortDurationLabel: "TALK / PANEL",
     description:
-      "Available pro-bono for university student orgs, charity initiatives, and community tech events covering full-stack software engineering, product-oriented development, UI/UX, and real-world marketing.",
+      "Pro-bono talks and workshops for student orgs, charities, and tech communities.",
     highlights: [
       "Practical talks on shipping full-stack & AI software as a student",
       "Code-first UI/UX engineering and hackathon pitching insights",
@@ -155,7 +156,7 @@ export const CONSULTATION_TIERS: ConsultationTier[] = [
     durationLabel: "3-HOUR WORKING SESSION",
     shortDurationLabel: "3-HR REVIEW",
     description:
-      "Focused 3-hour technical and UX review of your capstone or thesis project—helping student teams tighten architecture, database schemas, UI clarity, and defense readiness.",
+      "Focused 3-hour review to tighten system architecture, database design, UI clarity, and defense readiness.",
     highlights: [
       "System architecture, ERD / database & API flow review",
       "Hands-on UI/UX polish to make complex features easy to demo",

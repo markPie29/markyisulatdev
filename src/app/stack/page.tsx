@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { UNFAIR_ADVANTAGES, STACK_CATEGORIES } from "@/data/stack";
+import { CREATIVE_PORTFOLIO } from "@/data/profile";
 import { TechIcon } from "@/components/ui/TechIcon";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { MaskHeading } from "@/components/motion/MaskHeading";
@@ -62,7 +63,7 @@ export default function StackPage() {
         <SectionHeader
           index="02"
           title="CONTEXTUAL TOOL MATRIX"
-          actionLabel="Explore 17 Projects"
+          actionLabel="Explore 09 Builds"
           actionHref="/projects"
           className="mb-2"
         />
@@ -83,6 +84,17 @@ export default function StackPage() {
                   <p className="mt-3 text-sm leading-relaxed text-fg-muted sm:text-base">
                     {category.subtitle}
                   </p>
+                  {category.index === "05" && (
+                    <a
+                      href={CREATIVE_PORTFOLIO.workUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-5 inline-flex items-center gap-1.5 border border-line bg-surface px-3.5 py-2 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:border-fg hover:bg-invert-bg hover:text-invert-fg"
+                    >
+                      <span>Explore Creative Work</span>
+                      <ArrowUpRight size={13} aria-hidden="true" />
+                    </a>
+                  )}
                 </Reveal>
               </div>
 
@@ -109,7 +121,7 @@ export default function StackPage() {
                           </p>
                         </div>
 
-                        {tool.projectSlug && (
+                        {tool.projectSlug ? (
                           <Link
                             href={`/projects/${tool.projectSlug}`}
                             className="inline-flex shrink-0 items-center gap-1 self-start border border-line bg-surface px-3 py-1.5 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg sm:self-center"
@@ -117,6 +129,18 @@ export default function StackPage() {
                             <span>Case Study</span>
                             <ArrowUpRight size={13} aria-hidden="true" />
                           </Link>
+                        ) : (
+                          tool.externalUrl && (
+                            <a
+                              href={tool.externalUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex shrink-0 items-center gap-1 self-start border border-line bg-surface px-3 py-1.5 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg sm:self-center"
+                            >
+                              <span>{tool.externalLabel ?? "Creative Work"}</span>
+                              <ArrowUpRight size={13} aria-hidden="true" />
+                            </a>
+                          )
                         )}
                       </li>
                     ))}

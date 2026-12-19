@@ -1,4 +1,4 @@
-export type ProjectCategoryId = "real-users" | "passion" | "multimedia";
+export type ProjectCategoryId = "real-users" | "passion";
 
 export type ConsultationTierId = "business" | "speaking" | "thesis-capstone";
 
@@ -142,6 +142,8 @@ export interface ProjectItem {
   videoUrl?: string;
   liveUrl?: string;
   repoUrl?: string;
+  creativePortfolioUrl?: string;
+  creativePortfolioLabel?: string;
   featuredOnHome?: boolean;
   homeOrder?: number;
   homeTitle?: string;
@@ -159,6 +161,8 @@ export interface ExperienceRole {
   workMode: string;
   location: string;
   website?: string;
+  creativePortfolioUrl?: string;
+  creativePortfolioLabel?: string;
   logo: string;
   /** Optional alternate bitmap logo for Light Mode when SVG currentColor is not used. */
   logoLight?: string;
@@ -201,6 +205,8 @@ export interface StackToolItem {
   name: string;
   proof: string;
   projectSlug?: string;
+  externalUrl?: string;
+  externalLabel?: string;
 }
 
 export interface StackCategory {
@@ -224,7 +230,9 @@ export interface TestimonialItem {
   roleOrContext: string;
   serviceTag: string;
   quote: string;
-  projectSlug: string;
+  projectSlug?: string;
+  externalUrl?: string;
+  externalLabel?: string;
   projectTitle: string;
   deliveredScope: string;
   previewImage: string;
@@ -233,7 +241,8 @@ export interface TestimonialItem {
 
 export interface ServiceProofLink {
   label: string;
-  projectSlug: string;
+  projectSlug?: string;
+  externalUrl?: string;
 }
 
 export interface ServiceOffering {

@@ -124,7 +124,7 @@ export default function Image() {
               color: "#A3A3A3",
             }}
           >
-            4YRS+ SHIPPING · 20+ CLIENTS · 17 ARCHIVED BUILDS
+            4YRS+ SHIPPING · 20+ CLIENTS · 09 SOFTWARE BUILDS
           </span>
           <div
             style={{

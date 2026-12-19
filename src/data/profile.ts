@@ -1,5 +1,14 @@
 import type { ProfileData } from "@/types/portfolio";
 
+export const CREATIVE_PORTFOLIO = {
+  url: "https://creative.markyisulat.dev",
+  workUrl: "https://creative.markyisulat.dev/work",
+  servicesUrl: "https://creative.markyisulat.dev/services",
+  experienceUrl: "https://creative.markyisulat.dev/experience",
+  displayHost: "creative.markyisulat.dev",
+  label: "Creative Portfolio",
+} as const;
+
 export const PROFILE: ProfileData = {
   name: "Marky Isulat",
   firstName: "Marky",

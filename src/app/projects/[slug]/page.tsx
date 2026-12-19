@@ -153,7 +153,7 @@ export default async function ProjectCaseStudyPage({
               </ul>
             </div>
 
-            {(project.liveUrl || project.repoUrl) && (
+            {(project.liveUrl || project.repoUrl || project.creativePortfolioUrl) && (
               <div className="flex flex-col gap-2.5 p-5">
                 {project.liveUrl && (
                   <a
@@ -174,6 +174,19 @@ export default async function ProjectCaseStudyPage({
                     className="flex items-center justify-between border border-line bg-bg px-4 py-3 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:border-fg"
                   >
                     <span>Source Repository</span>
+                    <ArrowUpRight size={14} aria-hidden="true" />
+                  </a>
+                )}
+                {project.creativePortfolioUrl && (
+                  <a
+                    href={project.creativePortfolioUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between border border-line bg-bg px-4 py-3 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:border-fg"
+                  >
+                    <span>
+                      {project.creativePortfolioLabel ?? "Creative Case Study"}
+                    </span>
                     <ArrowUpRight size={14} aria-hidden="true" />
                   </a>
                 )}

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { PROFILE } from "@/data/profile";
+import { CREATIVE_PORTFOLIO, PROFILE } from "@/data/profile";
 import { getFeaturedHomeProjects } from "@/data/projects";
 import { EXPERIENCE_ROLES } from "@/data/experience";
 import { HOME_STACK_ROWS } from "@/data/stack";
@@ -255,6 +255,15 @@ export default function HomePage() {
                 className="border border-line bg-bg px-5 py-3 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:border-fg"
               >
                 {PROFILE.email}
+              </a>
+              <a
+                href={CREATIVE_PORTFOLIO.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 border border-line bg-bg px-5 py-3 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:border-fg"
+              >
+                <span>Creative Portfolio</span>
+                <ArrowUpRight size={14} aria-hidden="true" />
               </a>
               <ResumeTriggerButton label="Resume" />
             </div>

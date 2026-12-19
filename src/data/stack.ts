@@ -3,6 +3,7 @@ import type {
   StackCategory,
   UnfairAdvantagePillar,
 } from "@/types/portfolio";
+import { CREATIVE_PORTFOLIO } from "@/data/profile";
 
 export const UNFAIR_ADVANTAGES: UnfairAdvantagePillar[] = [
   {
@@ -250,17 +251,20 @@ export const STACK_CATEGORIES: StackCategory[] = [
       {
         name: "Adobe Photoshop",
         proof: "Product packaging, retail apparel mockups & ad creative suites",
-        projectSlug: "purehubs-nutrition",
+        externalUrl: CREATIVE_PORTFOLIO.workUrl,
+        externalLabel: "Creative Work",
       },
       {
         name: "Adobe Illustrator",
         proof: "Vector logos, shelter rebrands, jersey crests & shirt artwork",
-        projectSlug: "hope-for-angels",
+        externalUrl: CREATIVE_PORTFOLIO.workUrl,
+        externalLabel: "Creative Work",
       },
       {
         name: "Canva",
         proof: "Rapid social pubmats & co-branded campaign templates",
-        projectSlug: "access-brand-identity",
+        externalUrl: CREATIVE_PORTFOLIO.workUrl,
+        externalLabel: "Creative Work",
       },
       {
         name: "CapCut",

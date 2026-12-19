@@ -21,7 +21,7 @@ Antipolo City, Philippines | 0948-679-3481 | markyisulat@gmail.com | [markyisula
 
 ## PROFESSIONAL EXPERIENCE
 
-### Digital Marketing Specialist & Graphic Designer (Project-Based) • Off Grid Lifestyle PH (Aug 2026 – Present)
+### Digital Marketing Specialist & Graphic Designer (Project-Based) • Off Grid Lifestyle PH (Aug 2026 – Paused)
 *Next.js, Supabase, Tailwind CSS, Adobe Photoshop, Illustrator, Canva, CapCut, Meta Business Suite*  
 *Primarily remote, with on-site meetings, pop-up booths, and events | oglifestyleph.com*
 - Illustrated **8 original retail shirt designs** (*Social Club*, *DPC4*, *SOTG*) and ran organic launch campaigns generating **13.3K+ organic views (+66.1%, ₱0 ad spend)** and **+63.3% engagement lift** (`98` interactions, `757` page visits), with all three October drops ranking **#2–#4 all-time** on the brand's page.

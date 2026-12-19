@@ -7,6 +7,7 @@ import {
   HONORS_LIST,
   CERTIFICATIONS_LIST,
 } from "@/data/experience";
+import { CREATIVE_PORTFOLIO } from "@/data/profile";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import { TechIcon } from "@/components/ui/TechIcon";
 import { SectionHeader } from "@/components/ui/SectionHeader";
@@ -39,6 +40,15 @@ export default function ExperiencePage() {
             enterprise engineering internships, and project-based brand and
             marketing engagements.
           </p>
+          <a
+            href={CREATIVE_PORTFOLIO.experienceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center gap-1.5 border border-line bg-surface px-3.5 py-2 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:border-fg hover:bg-invert-bg hover:text-invert-fg"
+          >
+            <span>Creative Portfolio ({CREATIVE_PORTFOLIO.displayHost})</span>
+            <ArrowUpRight size={13} aria-hidden="true" />
+          </a>
         </Reveal>
       </header>
 
@@ -161,6 +171,22 @@ export default function ExperiencePage() {
                       {role.humanImpact}
                     </p>
                   </blockquote>
+
+                  {role.creativePortfolioUrl && (
+                    <div className="mt-5">
+                      <a
+                        href={role.creativePortfolioUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 border border-line bg-bg px-3.5 py-2 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:border-fg hover:bg-invert-bg hover:text-invert-fg"
+                      >
+                        <span>
+                          {role.creativePortfolioLabel ?? "View Creative Work"}
+                        </span>
+                        <ArrowUpRight size={13} aria-hidden="true" />
+                      </a>
+                    </div>
+                  )}
                 </Reveal>
               </div>
             </article>

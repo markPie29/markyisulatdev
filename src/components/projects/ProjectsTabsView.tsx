@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import * as Tabs from "@radix-ui/react-tabs";
 import { ArrowRight, Trophy } from "lucide-react";
+import { CreativeStudioBanner } from "@/components/ui/CreativeStudioBanner";
 import { TechIcon } from "@/components/ui/TechIcon";
 import { Reveal } from "@/components/motion/Reveal";
 import { cn } from "@/lib/utils";
@@ -25,7 +26,6 @@ export interface ProjectsTabsViewProps {
 const VALID_TABS: readonly ProjectCategoryId[] = [
   "real-users",
   "passion",
-  "multimedia",
 ];
 
 const MAX_VISIBLE_STACK_ICONS = 6;
@@ -165,7 +165,15 @@ export function ProjectsTabsView({
 
   useEffect(() => {
     const syncFromHash = () => {
-      const next = parseHashTab(window.location.hash);
+      const rawHash = window.location.hash;
+      if (rawHash === "#multimedia" || rawHash === "#creative-archive") {
+        const bridgeEl = document.getElementById("creative-archive");
+        if (bridgeEl) {
+          bridgeEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        return;
+      }
+      const next = parseHashTab(rawHash);
       if (next) {
         setActiveTab(next);
       }
@@ -188,11 +196,12 @@ export function ProjectsTabsView({
   };
 
   return (
-    <Tabs.Root value={activeTab} onValueChange={handleTabChange}>
-      <Tabs.List
-        aria-label="Project categories"
-        className="grid grid-cols-1 border border-line bg-bg sm:grid-cols-3 sm:divide-x sm:divide-line"
-      >
+    <div>
+      <Tabs.Root value={activeTab} onValueChange={handleTabChange}>
+        <Tabs.List
+          aria-label="Project categories"
+          className="grid grid-cols-1 border border-line bg-bg sm:grid-cols-2 sm:divide-x sm:divide-line"
+        >
         {categories.map((cat) => {
           const count = projects.filter((p) => p.category === cat.id).length;
           const isSelected = activeTab === cat.id;
@@ -256,6 +265,18 @@ export function ProjectsTabsView({
           </Tabs.Content>
         );
       })}
-    </Tabs.Root>
+        </Tabs.Root>
+
+      {/* 03 / Creative & Marketing Portfolio CTA */}
+      <section
+        id="creative-archive"
+        aria-label="Creative and marketing portfolio"
+        className="mt-14 scroll-mt-20"
+      >
+        <Reveal>
+          <CreativeStudioBanner variant="projects" />
+        </Reveal>
+      </section>
+    </div>
   );
 }

@@ -88,13 +88,30 @@ export default function TestimonialsPage() {
                   </div>
 
                   <div className="mt-6">
-                    <Link
-                      href={`/projects/${item.projectSlug}`}
-                      className="inline-flex items-center gap-2 border border-line bg-bg px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg"
-                    >
-                      <span>View Case Study: {item.projectTitle}</span>
-                      <ArrowUpRight size={14} aria-hidden="true" />
-                    </Link>
+                    {item.projectSlug ? (
+                      <Link
+                        href={`/projects/${item.projectSlug}`}
+                        className="inline-flex items-center gap-2 border border-line bg-bg px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg"
+                      >
+                        <span>View Case Study: {item.projectTitle}</span>
+                        <ArrowUpRight size={14} aria-hidden="true" />
+                      </Link>
+                    ) : (
+                      item.externalUrl && (
+                        <a
+                          href={item.externalUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 border border-line bg-bg px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg"
+                        >
+                          <span>
+                            {item.externalLabel ?? "View on Creative Portfolio"}:{" "}
+                            {item.projectTitle}
+                          </span>
+                          <ArrowUpRight size={14} aria-hidden="true" />
+                        </a>
+                      )
+                    )}
                   </div>
                 </Reveal>
               </div>
@@ -102,29 +119,57 @@ export default function TestimonialsPage() {
               {/* Right 5 columns: grayscale-to-color hover preview image */}
               <div className="lg:col-span-5">
                 <Reveal delay={0.08 + idx * 0.05}>
-                  <Link
-                    href={`/projects/${item.projectSlug}`}
-                    className="group block border border-line bg-surface transition-colors hover:border-fg"
-                  >
-                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface">
-                      <Image
-                        src={item.previewImage}
-                        alt={item.previewAlt}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 42vw"
-                        className="object-cover grayscale transition-all duration-400 ease-out group-hover:grayscale-0"
-                      />
-                    </div>
-                    <div className="flex items-center justify-between gap-3 border-t border-line px-4 py-3">
-                      <span className="truncate font-mono text-xs text-fg-muted">
-                        {item.projectTitle}
-                      </span>
-                      <span className="inline-flex shrink-0 items-center gap-1 font-mono text-xs uppercase tracking-wider text-fg">
-                        <span>Inspect</span>
-                        <ArrowUpRight size={13} aria-hidden="true" />
-                      </span>
-                    </div>
-                  </Link>
+                  {item.projectSlug ? (
+                    <Link
+                      href={`/projects/${item.projectSlug}`}
+                      className="group block border border-line bg-surface transition-colors hover:border-fg"
+                    >
+                      <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface">
+                        <Image
+                          src={item.previewImage}
+                          alt={item.previewAlt}
+                          fill
+                          sizes="(max-width: 1024px) 100vw, 42vw"
+                          className="object-cover grayscale transition-all duration-400 ease-out group-hover:grayscale-0"
+                        />
+                      </div>
+                      <div className="flex items-center justify-between gap-3 border-t border-line px-4 py-3">
+                        <span className="truncate font-mono text-xs text-fg-muted">
+                          {item.projectTitle}
+                        </span>
+                        <span className="inline-flex shrink-0 items-center gap-1 font-mono text-xs uppercase tracking-wider text-fg">
+                          <span>Inspect</span>
+                          <ArrowUpRight size={13} aria-hidden="true" />
+                        </span>
+                      </div>
+                    </Link>
+                  ) : (
+                    <a
+                      href={item.externalUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group block border border-line bg-surface transition-colors hover:border-fg"
+                    >
+                      <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface">
+                        <Image
+                          src={item.previewImage}
+                          alt={item.previewAlt}
+                          fill
+                          sizes="(max-width: 1024px) 100vw, 42vw"
+                          className="object-cover grayscale transition-all duration-400 ease-out group-hover:grayscale-0"
+                        />
+                      </div>
+                      <div className="flex items-center justify-between gap-3 border-t border-line px-4 py-3">
+                        <span className="truncate font-mono text-xs text-fg-muted">
+                          {item.projectTitle}
+                        </span>
+                        <span className="inline-flex shrink-0 items-center gap-1 font-mono text-xs uppercase tracking-wider text-fg">
+                          <span>Creative Studio</span>
+                          <ArrowUpRight size={13} aria-hidden="true" />
+                        </span>
+                      </div>
+                    </a>
+                  )}
                 </Reveal>
               </div>
             </article>

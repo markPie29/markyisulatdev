@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { PROFILE } from "@/data/profile";
+import { CREATIVE_PORTFOLIO, PROFILE } from "@/data/profile";
 import {
   getActiveNavIndex,
   PhtClock,
@@ -86,7 +86,29 @@ export function MobileTopBar() {
           aria-label="Mobile navigation"
           className="fixed inset-0 top-14 z-30 flex flex-col justify-between overflow-y-auto bg-bg px-4 py-6 sm:px-6 lg:hidden"
         >
-          <nav aria-label="Mobile primary navigation" className="divide-y divide-line border-y border-line">
+          <div>
+            <div
+              aria-label="Portfolio switcher"
+              className="mb-5 grid grid-cols-2 gap-px border border-line bg-line"
+            >
+              <span
+                aria-current="page"
+                className="flex items-center justify-center bg-invert-bg px-3 py-2 font-mono text-[11px] font-medium uppercase tracking-wider text-invert-fg"
+              >
+                Dev · Active
+              </span>
+              <a
+                href={CREATIVE_PORTFOLIO.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-1.5 bg-bg px-3 py-2 font-mono text-[11px] uppercase tracking-wider text-fg-muted transition-colors hover:bg-surface hover:text-fg focus-visible:outline focus-visible:outline-1 focus-visible:outline-fg"
+              >
+                <span>Creative</span>
+                <ArrowUpRight size={12} aria-hidden="true" />
+              </a>
+            </div>
+
+            <nav aria-label="Mobile primary navigation" className="divide-y divide-line border-y border-line">
             {PROFILE.navigation.map((item, idx) => {
               const isActive = activeIndex === idx;
               return (
@@ -117,6 +139,7 @@ export function MobileTopBar() {
               );
             })}
           </nav>
+          </div>
 
           <div className="mt-8 space-y-4 border-t border-line pt-6">
             <div className="flex items-center justify-between">

@@ -4,6 +4,7 @@ import type {
   ExperienceRole,
   HonorRecord,
 } from "@/types/portfolio";
+import { CREATIVE_PORTFOLIO } from "@/data/profile";
 
 export const EXPERIENCE_ROLES: ExperienceRole[] = [
   {
@@ -14,6 +15,8 @@ export const EXPERIENCE_ROLES: ExperienceRole[] = [
     company: "Marked Media",
     workMode: "Remote · Client-Facing",
     location: "Antipolo City, Philippines",
+    creativePortfolioUrl: CREATIVE_PORTFOLIO.workUrl,
+    creativePortfolioLabel: "View Creative Studio Work",
     logo: "/assets/brand-logos/marked-media.svg",
     overview:
       "Partnered directly with local businesses, startups, and brand founders to design, engineer, market, and deploy custom web applications, automated booking platforms, and cohesive visual identity systems.",
@@ -43,12 +46,14 @@ export const EXPERIENCE_ROLES: ExperienceRole[] = [
   {
     slug: "off-grid-lifestyle-ph",
     index: "02",
-    period: "AUG 2026 — PRESENT",
+    period: "AUG 2026 — PAUSED",
     role: "Digital Marketing & Graphic Designer",
     company: "Off Grid Lifestyle PH",
     workMode: "Project-Based · Remote & On-Site",
     location: "Remote · Pop-Up Booths & Live Events",
     website: "https://oglifestyleph.com",
+    creativePortfolioUrl: CREATIVE_PORTFOLIO.workUrl,
+    creativePortfolioLabel: "View Apparel & Campaign Work",
     logo: "/assets/brand-logos/off-grid-lifestyle-ph-white.png",
     logoLight: "/assets/brand-logos/off-grid-lifestyle-ph-black.png",
     overview:
@@ -111,6 +116,8 @@ export const EXPERIENCE_ROLES: ExperienceRole[] = [
     company: "Marketing Hive",
     workMode: "Remote Contract · International Clients",
     location: "Remote",
+    creativePortfolioUrl: CREATIVE_PORTFOLIO.workUrl,
+    creativePortfolioLabel: "View Ad & Social Creatives",
     logo: "/assets/brand-logos/marketing-hive-mono.png",
     invertOnLight: true,
     overview:

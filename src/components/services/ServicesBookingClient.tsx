@@ -19,6 +19,8 @@ import type {
   ServiceId,
   ServiceOffering,
 } from "@/types/portfolio";
+import { CREATIVE_PORTFOLIO } from "@/data/profile";
+import { CreativeStudioBanner } from "@/components/ui/CreativeStudioBanner";
 import {
   bookingSchema,
   type BookingInput,
@@ -178,78 +180,68 @@ export function ServicesBookingClient({
     });
   };
 
+  const softwareService = services.find((s) => s.id === "software-development");
+
   return (
-    <div className="space-y-16">
-      {/* Part 1: 3 Core Services (4/8 Split) */}
-      <section aria-label="Core engineering and design services">
+    <div className="space-y-14">
+      {/* Part 1: Flagship Software Service */}
+      <section aria-label="Software development service">
         <SectionHeader
           index="01"
-          title="CORE SERVICES"
+          title="SOFTWARE DEVELOPMENT"
           actionLabel="Jump to Booking"
           actionHref="#booking"
           className="mb-2"
         />
 
-        <div className="divide-y divide-line border-b border-line">
-          {services.map((service, idx) => (
+        {softwareService && (
+          <div className="border-b border-line">
             <article
-              key={service.id}
-              id={service.id}
-              className="scroll-mt-20 grid grid-cols-1 gap-8 py-10 lg:grid-cols-12 lg:gap-12 lg:py-12"
+              id={softwareService.id}
+              className="scroll-mt-20 grid grid-cols-1 gap-8 py-8 lg:grid-cols-12 lg:gap-12 lg:py-10"
             >
               {/* Left 4 columns */}
               <div className="lg:col-span-4 lg:sticky lg:top-10 lg:self-start">
-                <Reveal delay={idx * 0.04}>
+                <Reveal>
                   <p className="font-mono text-xs tracking-wider text-fg-subtle">
-                    SERVICE {service.index}
+                    SERVICE {softwareService.index}
                   </p>
-                  <h3 className="text-h2 mt-2 text-fg">{service.title}</h3>
+                  <h3 className="text-h2 mt-2 text-fg">{softwareService.title}</h3>
                   <p className="mt-2 font-mono text-xs uppercase tracking-wider text-fg-muted">
-                    {service.headline}
+                    {softwareService.headline}
                   </p>
-
-                  <ul className="mt-4 flex flex-wrap gap-2">
-                    {service.shortTags.map((tag) => (
-                      <li
-                        key={tag}
-                        className="border border-line bg-surface px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-fg-muted"
-                      >
-                        {tag}
-                      </li>
-                    ))}
-                  </ul>
 
                   <button
                     type="button"
-                    onClick={() => handleServiceInquire(service.id)}
-                    className="mt-6 inline-flex items-center gap-2 bg-invert-bg px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-invert-fg transition-opacity hover:opacity-90"
+                    onClick={() => handleServiceInquire(softwareService.id)}
+                    className="mt-6 inline-flex cursor-pointer items-center gap-2 bg-invert-bg px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-invert-fg transition-opacity hover:opacity-90"
                   >
-                    <span>Inquire for {service.title}</span>
+                    <span>Inquire</span>
                     <ArrowDown size={13} aria-hidden="true" />
                   </button>
                 </Reveal>
               </div>
 
               {/* Right 8 columns */}
-              <div className="space-y-6 lg:col-span-8">
-                <Reveal delay={0.05 + idx * 0.04}>
+              <div className="space-y-5 lg:col-span-8">
+                <Reveal delay={0.05}>
                   <p className="text-base leading-relaxed text-fg-muted">
-                    {service.description}
+                    {softwareService.description}
                   </p>
 
-                  <div className="mt-6 border border-line bg-surface p-5 sm:p-6">
+                  <div className="mt-5 border border-line bg-surface p-5">
                     <p className="text-mono-label mb-3 text-fg-subtle">
-                      Typical Deliverables
+                      Deliverables
                     </p>
                     <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                      {service.deliverables.map((item) => (
+                      {softwareService.deliverables.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2.5 text-sm leading-relaxed text-fg"
+                          className="flex items-start gap-2.5 text-sm leading-snug text-fg"
                         >
                           <Check
                             size={14}
-                            className="mt-1 shrink-0 text-fg-subtle"
+                            className="mt-0.5 shrink-0 text-fg-subtle"
                             aria-hidden="true"
                           />
                           <span>{item}</span>
@@ -258,35 +250,48 @@ export function ServicesBookingClient({
                     </ul>
                   </div>
 
-                  {service.proofs.length > 0 && (
-                    <div className="mt-6 flex flex-wrap items-center gap-3">
+                  {softwareService.proofs.length > 0 && (
+                    <div className="mt-5 flex flex-wrap items-center gap-2.5">
                       <span className="font-mono text-xs uppercase tracking-wider text-fg-subtle">
-                        Shipped Proof:
+                        Proof:
                       </span>
-                      {service.proofs.map((proof) => (
-                        <Link
-                          key={proof.projectSlug}
-                          href={`/projects/${proof.projectSlug}`}
-                          className="inline-flex items-center gap-1.5 border border-line bg-bg px-3 py-1.5 font-mono text-xs text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg"
-                        >
-                          <span>{proof.label}</span>
-                          <ArrowUpRight size={13} aria-hidden="true" />
-                        </Link>
-                      ))}
+                      {softwareService.proofs.map((proof) =>
+                        proof.projectSlug ? (
+                          <Link
+                            key={proof.label}
+                            href={`/projects/${proof.projectSlug}`}
+                            className="inline-flex items-center gap-1.5 border border-line bg-bg px-3 py-1.5 font-mono text-xs text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg"
+                          >
+                            <span>{proof.label}</span>
+                            <ArrowUpRight size={13} aria-hidden="true" />
+                          </Link>
+                        ) : (
+                          <a
+                            key={proof.label}
+                            href={proof.externalUrl ?? CREATIVE_PORTFOLIO.workUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 border border-line bg-bg px-3 py-1.5 font-mono text-xs text-fg transition-colors hover:bg-invert-bg hover:text-invert-fg"
+                          >
+                            <span>{proof.label}</span>
+                            <ArrowUpRight size={13} aria-hidden="true" />
+                          </a>
+                        ),
+                      )}
                     </div>
                   )}
                 </Reveal>
               </div>
             </article>
-          ))}
-        </div>
+          </div>
+        )}
       </section>
 
-      {/* Part 2: Consultation Tiers */}
+      {/* Part 2: Consultation & Advisory Tiers (Directly below Software Development) */}
       <section id="consultations" className="scroll-mt-20" aria-label="Consultation tiers">
         <SectionHeader
           index="02"
-          title="CONSULTATION & ADVISORY TIERS"
+          title="CONSULTATION & ADVISORY"
           actionLabel="Proceed to Form"
           actionHref="#booking"
           className="mb-6"
@@ -300,14 +305,14 @@ export function ServicesBookingClient({
                 <div
                   id={tier.id}
                   className={cn(
-                    "scroll-mt-20 flex h-full flex-col justify-between p-6 transition-colors sm:p-7",
+                    "scroll-mt-20 flex h-full flex-col justify-between p-6 transition-colors",
                     isSelected ? "bg-surface" : "bg-bg",
                   )}
                 >
                   <div>
-                    <div className="mb-4 flex items-center justify-between gap-2 border-b border-line pb-3">
+                    <div className="mb-3.5 flex items-center justify-between gap-2 border-b border-line pb-3">
                       <span className="font-mono text-xs tracking-wider text-fg-subtle">
-                        {`${tier.index} // ${tier.kicker}`}
+                        {tier.index}
                       </span>
                       {isSelected && (
                         <span className="bg-invert-bg px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-invert-fg">
@@ -318,25 +323,25 @@ export function ServicesBookingClient({
 
                     <h3 className="text-h3 text-fg">{tier.title}</h3>
 
-                    <div className="mt-3 flex flex-wrap items-baseline gap-3 font-mono text-xs">
-                      <span className="border border-line bg-bg px-2.5 py-1 font-medium text-fg">
+                    <div className="mt-2.5 flex flex-wrap items-baseline gap-2.5 font-mono text-xs">
+                      <span className="border border-line bg-bg px-2 py-0.5 font-medium text-fg">
                         {tier.priceLabel}
                       </span>
                       <span className="text-fg-subtle">{tier.durationLabel}</span>
                     </div>
 
-                    <p className="mt-4 text-sm leading-relaxed text-fg-muted">
+                    <p className="mt-3.5 text-sm leading-relaxed text-fg-muted">
                       {tier.description}
                     </p>
 
-                    <ul className="mt-5 space-y-2 border-t border-line pt-4">
-                      {tier.highlights.map((item) => (
+                    <ul className="mt-4 space-y-1.5 border-t border-line pt-3.5">
+                      {tier.homeBullets.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2.5 text-xs leading-relaxed text-fg-muted sm:text-sm"
+                          className="flex items-start gap-2 text-xs leading-snug text-fg-muted sm:text-sm"
                         >
                           <span
-                            className="mt-2 h-1 w-1 shrink-0 bg-fg-subtle"
+                            className="mt-1.5 h-1 w-1 shrink-0 bg-fg-subtle"
                             aria-hidden="true"
                           />
                           <span>{item}</span>
@@ -349,14 +354,14 @@ export function ServicesBookingClient({
                     type="button"
                     onClick={() => handleSelectTier(tier.id, true)}
                     className={cn(
-                      "mt-6 inline-flex w-full items-center justify-between border px-4 py-2.5 font-mono text-xs uppercase tracking-wider transition-colors",
+                      "mt-5 inline-flex w-full cursor-pointer items-center justify-between border px-4 py-2.5 font-mono text-xs uppercase tracking-wider transition-colors",
                       isSelected
                         ? "border-fg bg-invert-bg text-invert-fg"
                         : "border-line bg-bg text-fg hover:border-fg hover:bg-surface",
                     )}
                   >
                     <span>
-                      {isSelected ? "Selected — Continue to Form" : "Select Tier"}
+                      {isSelected ? "Selected — Continue" : "Select Tier"}
                     </span>
                     <ArrowDown size={13} aria-hidden="true" />
                   </button>
@@ -367,10 +372,26 @@ export function ServicesBookingClient({
         </div>
       </section>
 
-      {/* Part 3: Modular Booking Form */}
-      <section id="booking" className="scroll-mt-20" aria-label="Booking inquiry form">
+      {/* Part 3: Multimedia Design & Digital Marketing — Branded Cobalt Studio CTA */}
+      <section aria-label="Creative and marketing studio">
         <SectionHeader
           index="03"
+          title="CREATIVE & MARKETING STUDIO"
+          className="mb-6"
+        />
+
+        <Reveal>
+          <CreativeStudioBanner
+            variant="services"
+            onInquire={(serviceId) => handleServiceInquire(serviceId)}
+          />
+        </Reveal>
+      </section>
+
+      {/* Part 4: Modular Booking Form */}
+      <section id="booking" className="scroll-mt-20" aria-label="Booking inquiry form">
+        <SectionHeader
+          index="04"
           title="BOOKING & INQUIRY BRIEF"
           className="mb-8"
         />
@@ -379,19 +400,14 @@ export function ServicesBookingClient({
           {/* Left 4 cols: Booking Context & Direct Email */}
           <div className="space-y-6 lg:col-span-4">
             <div className="border border-line bg-surface p-6">
-              <p className="text-mono-label mb-3 text-fg-subtle">
+              <p className="text-mono-label mb-2 text-fg-subtle">
                 HOW ENGAGEMENTS START
               </p>
               <p className="text-sm leading-relaxed text-fg-muted">
-                Every inquiry generates a structured technical brief with a
-                verified reference ID. Responses are typically sent within 24–48
-                business hours (PHT / UTC+8).
+                Responses within 24–48 business hours (PHT). Prefer direct email?
               </p>
 
-              <div className="mt-5 border-t border-line pt-4">
-                <p className="text-mono-label mb-1.5 text-fg-subtle">
-                  DIRECT EMAIL
-                </p>
+              <div className="mt-4 border-t border-line pt-4">
                 <a
                   href={`mailto:${recipientEmail}`}
                   className="inline-flex items-center gap-1.5 font-mono text-xs text-fg underline decoration-line underline-offset-4 transition-colors hover:decoration-fg"

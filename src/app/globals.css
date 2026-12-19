@@ -40,6 +40,7 @@
   --color-invert-fg: var(--invert-fg);
   --font-sans: var(--font-helvetica-neue), "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-creative: var(--font-jakarta), "Plus Jakarta Sans", sans-serif;
 }
 
 @layer base {
@@ -76,6 +77,16 @@
     outline: 1px solid var(--fg);
     outline-offset: 2px;
   }
+}
+
+/* Authentic creative.markyisulat.dev Cobalt blueprint surface */
+.creative-cobalt-surface {
+  background-color: #0044ff;
+  background-image:
+    radial-gradient(circle at 50% 18%, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 60%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
 }
 
 /* Fluid Swiss Typographic Scale */
